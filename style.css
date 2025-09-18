@@ -1,0 +1,53 @@
+/* Reseteo básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo general */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #ece9e6, #ffffff);
+  color: #333;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+/* Imagen principal del header */
+header img {
+  border-radius: 50%;
+  border: 3px solid #4CAF50;
+  padding: 5px;
+  background-color: #fff;
+}
+
+/* Título */
+header h1 {
+  font-size: 2.5rem;
+  color: #4CAF50;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+/* Links con iconos */
+a img {
+  width: 50px;
+  margin: 10px;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto hover en los íconos */
+a img:hover {
+  transform: scale(1.2);
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+}
